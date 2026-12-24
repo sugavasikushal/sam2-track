@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+outputs/
+checkpoints/
+*.pt
+*.mp4
+*.zip
+.env
